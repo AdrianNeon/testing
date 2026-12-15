@@ -1,11 +1,15 @@
 # MFCC + BiLSTM + CTC: Exam Study Guide
 
-This guide explains the project’s two main Python files:
+This guide explains the local project’s two main Python files:
 
-- [`train_ctc.py`](train_ctc.py) prepares the recordings, trains the speech recognizer, prints training metrics, and saves a checkpoint.
-- [`evaluate_ctc.py`](evaluate_ctc.py) loads that checkpoint and evaluates it on recordings that were held out from training.
+- `train_ctc.py` prepares the recordings, trains the speech recognizer, prints training metrics, and saves a checkpoint.
+- `evaluate_ctc.py` loads that checkpoint and evaluates it on recordings that were held out from training.
+
+The code excerpts below come from those local scripts. In this GitHub repository, this guide is uploaded by itself under `deep_learning/`; the scripts, recordings, and checkpoint are not included in the repository.
 
 ## 1. Project layout
+
+This tree shows the local training project layout used for the examples; it is not the contents of the GitHub `deep_learning/` folder.
 
 ```text
 .
